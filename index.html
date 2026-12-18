@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leaderboard Reward Mitra Starlite Q4 2026</title>
+<style>
+:root{--gold:#f5b942;--gold2:#ffd97a;--blue:#3b8cff;--cyan:#4fc3ff;--ink:#e8f0ff;--mute:#8fa8d6}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{position:relative;color:var(--ink);font-family:"Segoe UI",system-ui,sans-serif;background:#040a1f}
+body:before{content:"";position:absolute;top:0;left:0;right:0;height:100%;z-index:-1;background:linear-gradient(180deg,rgba(4,10,31,.3) 0,rgba(4,10,31,.42) 18vw,#040a1f 34vw),url(img/bg.jpg) center top/100% auto no-repeat,#040a1f}
+.app{max-width:1360px;margin:0 auto;padding:18px 22px 14px;min-height:100%;display:flex;flex-direction:column;gap:14px}
+/* top bar */
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.18em;font-size:14px}
+.logo{padding:0}.logo img{height:96px;width:auto;display:block;filter:drop-shadow(0 0 10px rgba(255,255,255,.7)) drop-shadow(0 0 22px rgba(79,195,255,.55))}
+.logo i{width:36px;height:36px;border-radius:10px;background:#fff;display:grid;place-items:center;color:#0b3a8a;font-style:normal;font-size:20px}
+.ttl{margin-left:8px}
+.ttl h1{font-size:clamp(20px,2.6vw,30px);font-weight:900;letter-spacing:.05em;line-height:1.1;background:linear-gradient(180deg,#fff,#a9cdff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ttl h1,.ttl p{text-shadow:0 2px 12px rgba(0,0,0,.7)}
+.ttl p{font-size:11px;letter-spacing:.2em;color:var(--cyan);margin-top:2px}
+.chips{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.chip{backdrop-filter:blur(6px);padding:6px 14px;border-radius:12px;background:rgba(10,28,70,.75);border:1px solid rgba(79,195,255,.3);font-size:11px;color:var(--mute);letter-spacing:.08em}
+.chip b{display:block;font-size:17px;color:#fff;letter-spacing:0}
+.period{padding:9px 18px;border-radius:99px;background:linear-gradient(180deg,#ffe49a,#f5b942);color:#0b2a6b;font-weight:800;font-size:13px}
+/* main */
+.main{flex:1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;min-height:0}
+.panel{backdrop-filter:blur(6px);background:linear-gradient(180deg,rgba(14,36,86,.72),rgba(7,20,52,.82));border:1px solid rgba(79,195,255,.3);border-radius:20px;box-shadow:0 0 36px rgba(59,140,255,.14);padding:16px 16px 12px;display:flex;flex-direction:column;min-height:0}
+.ph{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.ph h2{font-size:13px;letter-spacing:.22em;color:var(--cyan);font-weight:800}
+.ph span{font-size:11px;color:var(--mute)}
+.cols,.row{display:grid;grid-template-columns:44px minmax(0,1fr) repeat(4,68px);align-items:center;gap:6px}
+.cols span.num{letter-spacing:.06em;font-size:9.5px}
+.num{text-align:center;font-weight:700;font-size:13px;color:#d6e3ff}
+.num.act{font-size:17px;font-weight:800;color:var(--cyan)}.r1 .num.act{color:var(--gold2);font-size:19px}
+.num.sus{color:#ffb86b}.num.dis{color:#ff8a98}
+.cols .num{color:var(--mute);font-weight:400}
+.cols{font-size:10px;letter-spacing:.2em;color:var(--mute);padding:0 10px 8px;margin-bottom:2px;border-bottom:1px solid rgba(79,195,255,.15)}
+.cols span:first-child{text-align:center}
+
+.list{flex:1;overflow:auto;padding-right:6px;scrollbar-width:thin;scrollbar-color:#2a4d9a transparent;max-height:calc(100vh - 230px);min-height:420px}
+.row{padding:9px 10px;border-radius:12px;margin-bottom:6px;background:rgba(18,44,100,.4);border:1px solid rgba(79,195,255,.1);transition:.15s}
+.row:hover{border-color:rgba(79,195,255,.5);background:rgba(24,56,124,.55)}
+.row.r1{background:linear-gradient(90deg,rgba(245,185,66,.28),rgba(245,185,66,.05));border-color:var(--gold);box-shadow:0 0 18px rgba(245,185,66,.22)}
+.rank{width:36px;height:36px;justify-self:center;display:grid;place-items:center;font-weight:800;font-size:14px;color:#9db8e8}
+.badge{border-radius:50%;border:2px solid;font-size:16px}
+.r1 .badge{border-color:var(--gold);color:var(--gold2);background:radial-gradient(#6b4a0a,#2a1c02);box-shadow:0 0 12px var(--gold)}
+.r2 .badge{border-color:#b9c7e0;color:#e6eefc;background:radial-gradient(#4a5a7a,#1c2640)}
+.r3 .badge{border-color:#c98a4b;color:#f0c291;background:radial-gradient(#6a4220,#2a1a0c)}
+.who{display:flex;align-items:center;gap:11px;min-width:0}
+.av{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px;color:#fff;border:2px solid rgba(255,255,255,.25)}
+.nm{min-width:0;flex:1}
+.nl{display:flex;align-items:center;gap:8px;min-width:0}
+.tb{flex:none;padding:2px 8px;border-radius:99px;font-size:9.5px;font-weight:800;letter-spacing:.08em;border:1px solid;white-space:nowrap}
+.tb.t1{color:#3a2300;background:linear-gradient(180deg,#ffe49a,#f5b942);border-color:#fff1c0;box-shadow:0 0 10px rgba(245,185,66,.5)}
+.tb.t2{color:#0b2a6b;background:linear-gradient(180deg,#f2f6ff,#b9c7e0);border-color:#fff}
+.tb.t3{color:#fff;background:linear-gradient(180deg,#d9955a,#9a5a26);border-color:#f0c291}
+.nm b{display:block;min-width:0;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;align-items:center;gap:8px;margin-top:4px;font-size:10px;letter-spacing:.06em;color:var(--mute)}
+.meta .pv{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:110px}
+.tag{padding:1px 7px;border-radius:5px;font-weight:700;border:1px solid;font-size:9px}
+.t-legend{color:var(--gold2);border-color:var(--gold);background:rgba(245,185,66,.15)}
+.t-elite{color:#9fd0ff;border-color:#4fa0ff;background:rgba(79,160,255,.15)}
+.t-pro{color:#8ff0d0;border-color:#3cc9a0;background:rgba(60,201,160,.12)}
+.t-rising{color:#c7b3ff;border-color:#8a6cff;background:rgba(138,108,255,.12)}
+.bar{flex:1;max-width:120px;height:4px;border-radius:3px;background:rgba(255,255,255,.1);overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--cyan))}
+.pct{font-size:10px;color:var(--cyan);min-width:34px}
+.pts{text-align:right;font-weight:800;font-size:19px;color:var(--cyan)}
+.r1 .pts{color:var(--gold2);font-size:21px}
+.pts small{font-size:10px;color:var(--mute);margin-left:3px;font-weight:600}
+.foot{display:flex;align-items:center;gap:8px;font-size:11px;color:#6ee7a8;margin:-4px 0 10px}
+.foot:before{content:"";width:7px;height:7px;border-radius:50%;background:#2ee59d;box-shadow:0 0 8px #2ee59d}
+/* right column */
+.side{display:flex;flex-direction:column;gap:12px;min-height:0}
+.champ{display:flex;align-items:center;gap:16px;padding:14px 18px;border-radius:20px;border:1px solid var(--gold);backdrop-filter:blur(6px);background:linear-gradient(120deg,rgba(245,185,66,.28),rgba(245,185,66,.06)),rgba(7,20,52,.82);box-shadow:0 0 30px rgba(245,185,66,.2)}
+.champ svg{width:62px;flex:none;filter:drop-shadow(0 0 14px rgba(245,185,66,.6))}
+.champ small{font-size:11px;letter-spacing:.25em;color:var(--gold2)}
+.champ b{display:block;font-size:clamp(16px,1.8vw,21px);margin:2px 0}
+.champ .wa{display:inline;font-size:inherit;margin:0;color:var(--gold2)}
+.champ .wn{display:inline;font-size:inherit;margin:0;color:var(--cyan)}
+.champ span{line-height:1.5;font-size:12px;color:#c3d3f3}
+.rh{display:flex;align-items:center;justify-content:space-between;padding:0 4px}
+.rh h2{text-shadow:0 2px 10px rgba(0,0,0,.9);font-size:13px;letter-spacing:.22em;color:var(--gold2);font-weight:800}
+.rh span{font-size:11px;font-weight:800;padding:4px 12px;border-radius:99px;background:var(--gold2);color:#0b2a6b}
+.tiers{display:flex;flex-direction:column;gap:12px}
+.card{position:relative;display:grid;grid-template-columns:170px minmax(0,1fr);gap:18px;align-items:center;padding:14px 18px 14px 14px;border-radius:22px;border:1px solid rgba(79,195,255,.3);background:linear-gradient(135deg,rgba(24,56,130,.85),rgba(8,24,64,.92));overflow:hidden}
+.card:before{content:"";position:absolute;right:-60px;top:-60px;width:190px;height:190px;border-radius:50%;background:radial-gradient(rgba(255,255,255,.14),transparent 70%)}
+.card.c1{background:linear-gradient(135deg,#c8e6ff,#7cb9f4);color:#0a2260;border-color:#fff;box-shadow:0 0 30px rgba(245,185,66,.3)}
+.card.c2{background:linear-gradient(135deg,#3b78e8,#1b48ac)}
+.pic{width:170px;min-height:116px;display:grid;place-items:center}
+.pic img{display:block}
+.pic.round img{width:116px;height:116px;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,.75);box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.pic.wide img{width:170px;height:auto;aspect-ratio:1260/760;border-radius:16px;object-fit:contain;box-shadow:0 6px 18px rgba(0,30,90,.3)}
+.info{min-width:0;position:relative}
+.toprow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lbl{display:inline-block;padding:3px 12px;border-radius:99px;font-weight:800;font-size:11px;letter-spacing:.12em;background:rgba(255,255,255,.2)}
+.c1 .lbl{background:#0a2260;color:#fff}
+.need{font-size:11px;font-weight:700;padding:3px 10px;border-radius:99px;background:rgba(245,185,66,.2);color:var(--gold2);border:1px solid rgba(245,185,66,.5)}
+.c1 .need{background:rgba(10,34,96,.1);color:#0a2260;border-color:rgba(10,34,96,.35)}
+.hc{font-size:clamp(28px,3vw,38px);font-weight:900;font-style:italic;line-height:1.05;margin-top:6px}
+.hc small{font-size:.38em;margin-left:5px;font-style:normal;opacity:.85}
+.prize{font-weight:800;font-size:clamp(14px,1.5vw,17px);margin-top:1px}
+.cost{font-size:11.5px;opacity:.75;margin-top:1px}
+.prog{margin-top:9px}
+.prog .tr{height:6px;border-radius:4px;background:rgba(255,255,255,.18);overflow:hidden}
+.c1 .prog .tr{background:rgba(10,34,96,.15)}
+.prog .tr i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#4fc3ff,#ffd97a)}
+.c1 .prog .tr i{background:linear-gradient(90deg,#1b5fe0,#f5a623)}
+.prog span{display:block;font-size:10.5px;margin-top:4px;opacity:.85}
+.tagline{text-align:center;font-weight:900;font-size:15px;letter-spacing:.08em;color:var(--gold2);padding-top:2px}
+.note{text-align:center;font-size:10.5px;color:#6f87b8}
+.meta{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"pv pct" "bar bar";gap:4px 8px;align-items:center}
+.meta .pv{grid-area:pv}.meta .pct{grid-area:pct}.meta .bar{grid-area:bar;height:3px}
+.meta .pv{max-width:none;width:auto}.tag{text-align:center;padding:1px 0}.meta .bar{max-width:none;width:100%}
+.tools{display:flex;gap:8px;margin:0 0 10px;flex-wrap:wrap}
+.sbox{position:relative;flex:1 1 200px;min-width:0}
+.sbox svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--mute);pointer-events:none}
+.sbox input,.tools select{width:100%;height:38px;border-radius:12px;border:1px solid rgba(79,195,255,.3);background:rgba(10,28,70,.8);color:#fff;font:inherit;font-size:13px;outline:none;transition:.15s}
+.sbox input{padding:0 34px 0 36px}.sbox input::placeholder{color:#6f87b8}
+.sbox input:focus,.tools select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(79,195,255,.18)}
+.tools select{width:auto;padding:0 10px;cursor:pointer}.tools select option{background:#0a1a45}
+.sclr{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:26px;height:26px;border:0;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;cursor:pointer;display:none}
+.sbox.has .sclr{display:block}
+.dd{position:absolute;top:44px;left:0;right:0;max-height:300px;overflow:auto;z-index:30;display:none;padding:6px;border-radius:14px;background:#0a1a45;border:1px solid rgba(79,195,255,.5);box-shadow:0 18px 40px rgba(0,0,0,.55);scrollbar-width:thin;scrollbar-color:#2a4d9a transparent}
+.dd.open{display:block}
+.ddi{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:9px;cursor:pointer;font-size:13px}
+.ddi:hover,.ddi.on{background:rgba(59,140,255,.28)}
+.ddi .dr{flex:none;width:30px;font-size:11px;color:var(--mute);font-weight:700}
+.ddi .dn{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.ddi .dh{flex:none;font-size:12px;color:var(--cyan);font-weight:700}
+.dde{padding:12px;text-align:center;font-size:12px;color:var(--mute)}
+.cnt{font-size:11px;color:var(--mute);margin:0 4px 8px}
+.empty{padding:40px 10px;text-align:center;color:var(--mute);font-size:13px}
+.empty b{display:block;color:#fff;font-size:15px;margin-bottom:4px}
+.hl{background:rgba(245,185,66,.35);color:#fff;border-radius:3px;padding:0 1px}
+.meta .pct{min-width:0;text-align:right}
+@media(max-width:520px){.meta{grid-template-columns:minmax(0,1fr) 30px}}
+.row{cursor:pointer}.row:focus-visible{outline:2px solid var(--cyan)}
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(2,8,24,.72);backdrop-filter:blur(6px)}
+.modal.open{display:flex}
+.mbox{position:relative;width:min(460px,100%);border-radius:24px;padding:22px 22px 18px;background:linear-gradient(180deg,#10286a,#071a45);border:1px solid rgba(79,195,255,.5);box-shadow:0 20px 70px rgba(0,0,0,.6),0 0 40px rgba(59,140,255,.25);animation:pop .18s ease-out}
+@keyframes pop{from{transform:scale(.94);opacity:0}}
+.mx{position:absolute;top:12px;right:14px;width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-size:18px;cursor:pointer}
+.mx:hover{background:rgba(255,255,255,.2)}
+.mh{display:flex;align-items:center;gap:14px;padding-right:34px}
+.mh .av{width:50px;height:50px;font-size:16px}
+.mh small{font-size:10.5px;letter-spacing:.2em;color:var(--cyan)}
+.mh b{display:block;font-size:18px;line-height:1.2;margin-top:2px}
+.mh span{font-size:12px;color:var(--mute)}
+.mtot{margin:16px 0 14px;padding:12px 16px;border-radius:16px;background:rgba(18,44,100,.6);border:1px solid rgba(79,195,255,.25);display:flex;justify-content:space-between;align-items:center}
+.mtot span{font-size:11px;letter-spacing:.15em;color:var(--mute)}
+.mtot b{font-size:30px;color:var(--gold2)}.mtot b small{font-size:13px;color:var(--mute);margin-left:4px}
+.m4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0 14px}
+.m4 div{padding:9px 6px;border-radius:14px;text-align:center;background:rgba(18,44,100,.6);border:1px solid rgba(79,195,255,.22)}
+.m4 span{display:block;font-size:9px;letter-spacing:.1em;color:var(--mute)}
+.m4 b{display:block;font-size:17px;margin-top:3px}
+.m4 .ac{border-color:var(--gold)}.m4 .ac b{color:var(--gold2);font-size:20px}.m4 .su b{color:#ffb86b}.m4 .di b{color:#ff8a98}
+.mr .md{grid-column:1/-1;font-size:10.5px;color:var(--mute);margin-top:-5px;padding-left:88px}
+.mt{font-size:11px;letter-spacing:.2em;color:var(--cyan);margin-bottom:8px}
+.mr{display:grid;grid-template-columns:78px 1fr 64px;gap:10px;align-items:center;margin-bottom:9px;font-size:13px}
+.mr .tr{height:12px;border-radius:7px;background:rgba(255,255,255,.1);overflow:hidden}
+.mr .tr i{display:block;height:100%;border-radius:7px;background:linear-gradient(90deg,var(--blue),var(--cyan))}
+.mr.best .tr i{background:linear-gradient(90deg,#f5a623,var(--gold2))}
+.mr b{text-align:right}
+.mtiers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.mtiers div{padding:8px 6px;border-radius:12px;text-align:center;background:rgba(18,44,100,.55);border:1px solid rgba(79,195,255,.2);font-size:10.5px;color:var(--mute)}
+.mtiers b{display:block;font-size:14px;color:#fff;margin-top:2px}
+.mtiers .ok{border-color:var(--gold);}
+.mn{margin-top:12px;font-size:10.5px;color:#6f87b8;text-align:center}
+@media(min-width:1001px){.panel{height:0;min-height:100%}.list{max-height:none;min-height:0}}
+@media(max-width:1000px){.main{grid-template-columns:1fr}.side{order:-1}.list{max-height:520px;min-height:0}.chips{margin-left:0}}
+@media(max-width:520px){.tools select{flex:1}.card{grid-template-columns:96px 1fr}.pic{width:96px;height:80px}.cols,.row{grid-template-columns:34px minmax(0,1fr) 64px}.cols .tot,.cols .sus,.cols .dis,.row .tot,.row .sus,.row .dis,.cols span.num:nth-child(3),.cols span.num:nth-child(5),.cols span.num:nth-child(6){display:none}.meta .pv,.bar{display:none}}
+
+/* ===== animasi & interaksi kursor ===== */
+.row{position:relative;overflow:hidden;transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s,border-color .22s,background .22s}
+.row:hover{transform:translateX(5px);border-color:rgba(79,195,255,.65);background:rgba(26,60,132,.62);box-shadow:0 10px 26px rgba(0,0,0,.38),0 0 20px rgba(79,195,255,.22)}
+.row.r1:hover{border-color:#ffd97a;box-shadow:0 10px 26px rgba(0,0,0,.4),0 0 28px rgba(245,185,66,.45)}
+.row:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(160px circle at var(--mx,50%) var(--my,50%),rgba(110,200,255,.26),transparent 65%)}
+.row.r1:before{background:radial-gradient(160px circle at var(--mx,50%) var(--my,50%),rgba(255,217,122,.3),transparent 65%)}
+.row:hover:before{opacity:1}
+.row:after{content:"";position:absolute;left:0;top:18%;bottom:18%;width:3px;border-radius:0 3px 3px 0;background:linear-gradient(180deg,var(--cyan),var(--blue));transform:scaleY(0);transition:transform .22s}
+.row.r1:after{background:linear-gradient(180deg,#ffe49a,#f5a623)}
+.row:hover:after{transform:scaleY(1)}
+.row .av,.row .rank,.row .num.act{transition:transform .25s cubic-bezier(.3,1.5,.5,1)}
+.row:hover .av{transform:scale(1.12) rotate(-5deg)}
+.row:hover .rank{transform:scale(1.15)}
+.row:hover .num.act{transform:scale(1.12)}
+.row:active{transform:translateX(5px) scale(.992)}
+.bar i,.prog .tr i{transform-origin:left;animation:grow .9s cubic-bezier(.2,.8,.2,1) .15s backwards}
+@keyframes grow{from{transform:scaleX(0)}}
+.list.enter .row{animation:rowIn .45s cubic-bezier(.2,.8,.2,1) backwards}
+.list.enter .row:nth-child(1){animation-delay:.05s}.list.enter .row:nth-child(2){animation-delay:.1s}.list.enter .row:nth-child(3){animation-delay:.15s}.list.enter .row:nth-child(4){animation-delay:.2s}.list.enter .row:nth-child(5){animation-delay:.25s}.list.enter .row:nth-child(6){animation-delay:.3s}.list.enter .row:nth-child(7){animation-delay:.35s}.list.enter .row:nth-child(8){animation-delay:.4s}.list.enter .row:nth-child(n+9){animation-delay:.45s}
+@keyframes rowIn{from{opacity:0;transform:translateY(14px)}}
+.card{transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out,box-shadow .3s,border-color .3s}
+.card:hover{transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-5px) scale(1.015);box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 28px rgba(79,195,255,.3);border-color:rgba(255,255,255,.7)}
+.card.c1:hover{box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 36px rgba(245,185,66,.55)}
+.card:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 38%,rgba(255,255,255,.38) 50%,transparent 62%);transform:translateX(-130%)}
+.card:hover:after{transform:translateX(130%);transition:transform .9s ease}
+.pic img{transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+.card:hover .pic img{transform:scale(1.1) rotate(2deg)}
+.card .hc{transition:transform .25s;transform-origin:left}.card:hover .hc{transform:scale(1.05)}
+.champ{transition:transform .25s,box-shadow .3s}
+.champ:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.4),0 0 40px rgba(245,185,66,.45)}
+.champ:hover svg{animation:wiggle .7s ease}
+@keyframes wiggle{20%{transform:rotate(-10deg) scale(1.12)}45%{transform:rotate(8deg) scale(1.12)}70%{transform:rotate(-4deg) scale(1.06)}}
+.chip{transition:transform .22s,box-shadow .22s,border-color .22s}
+.chip:hover{transform:translateY(-4px);border-color:var(--cyan);box-shadow:0 10px 24px rgba(0,0,0,.35),0 0 18px rgba(79,195,255,.3)}
+.period{transition:transform .22s,box-shadow .22s}.period:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 10px 24px rgba(245,185,66,.45)}
+.logo img{transition:transform .4s cubic-bezier(.3,1.5,.5,1),filter .3s}
+.logo img:hover{transform:rotate(12deg) scale(1.12);filter:drop-shadow(0 0 14px rgba(255,255,255,.9)) drop-shadow(0 0 30px rgba(79,195,255,.8))}
+.panel{transition:border-color .3s,box-shadow .3s}.panel:hover{border-color:rgba(79,195,255,.55);box-shadow:0 0 44px rgba(59,140,255,.24)}
+.sbox input,.tools select{transition:border-color .2s,box-shadow .2s,transform .2s}
+.sbox input:hover,.tools select:hover{border-color:rgba(79,195,255,.65)}
+.rh span{transition:transform .2s}.rh span:hover{transform:scale(1.06)}
+.tb{animation:tbGlow 2.2s ease-in-out infinite}
+@keyframes tbGlow{50%{filter:brightness(1.25);box-shadow:0 0 14px rgba(255,217,122,.7)}}
+.ddi{transition:background .15s,transform .15s}.ddi:hover{transform:translateX(3px)}
+.mx{transition:transform .2s,background .2s}.mx:hover{transform:rotate(90deg) scale(1.1)}
+.mr .tr i{transform-origin:left;animation:grow .7s cubic-bezier(.2,.8,.2,1) backwards}
+.m4 div{transition:transform .2s}.m4 div:hover{transform:translateY(-3px)}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+ <div class="top">
+  <div class="logo"><img src="img/logo-star.png" alt="Starlite"></div>
+  <div class="ttl"><h1>LEADERBOARD MITRA</h1><p>PROGRAM REWARD · HC ACTIVE</p></div>
+  <div class="chips">
+   <div class="chip">TOTAL HC<b id="tot"></b></div>
+   <div class="chip">HC ACTIVE<b id="act"></b></div>
+   <div class="chip">MITRA PESERTA<b id="mit"></b></div>
+   <div class="period">Q4 2026 · Oktober – Desember</div>
+  </div>
+ </div>
+ <div class="main">
+  <section class="panel">
+   <div class="ph"><h2>RANKING MITRA</h2><span>Target terendah: 10.000 HC (Tier 3)</span></div>
+   <div class="foot">Data HC aktif Okt – Des 2026 · diperbarui 18 Des 2026</div>
+   <div class="tools">
+    <div class="sbox" id="sbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Cari nama Mitra…" autocomplete="off" aria-label="Cari nama Mitra"><button class="sclr" id="sclr" aria-label="Hapus pencarian">×</button><div class="dd" id="dd" role="listbox"></div></div>
+    <select id="fp" aria-label="Filter provinsi"><option value="">Semua provinsi</option></select>
+   </div>
+   <div class="cnt" id="cnt"></div>
+   <div class="cols"><span>RANK</span><span>MITRA</span><span class="num">TOTAL HC</span><span class="num">ACTIVE</span><span class="num">SUSPEND</span><span class="num">DISMANTLE</span></div>
+   <div class="list" id="list"></div>
+  </section>
+  <aside class="side">
+   <div class="champ">
+    <svg viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8a5a0c"/><stop offset=".35" stop-color="#ffe9a3"/><stop offset=".6" stop-color="#f5b942"/><stop offset="1" stop-color="#8a5a0c"/></linearGradient></defs><path d="M50 20h100v50c0 38-22 62-50 66-28-4-50-28-50-66z" fill="url(#g)"/><path d="M50 34H22c0 30 14 48 36 52M150 34h28c0 30-14 48-36 52" fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round"/><rect x="90" y="134" width="20" height="30" fill="url(#g)"/><path d="M62 164h76l8 18H54z" fill="url(#g)"/><rect x="40" y="182" width="120" height="26" rx="4" fill="url(#g)"/><text x="100" y="75" text-anchor="middle" font-size="40" fill="#7a4d06" font-weight="900">★</text></svg>
+    <div><small>#1 SAAT INI</small><b id="wn"></b><span id="ws"></span></div>
+   </div>
+   <div class="rh"><h2>HADIAH PROGRAM</h2><span>Oktober – Desember 2026</span></div>
+   <div class="tiers" id="tiers"></div>
+  </aside>
+ </div>
+</div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mname"><div class="mbox"><button class="mx" id="mx" aria-label="Tutup">×</button><div id="mbody"></div></div></div>
+<script>
+const TIERS=[{n:1,hc:20000,pz:"1 Unit Mobil BYD M6 DM",cost:"Rp 15.000",img:"mobil",cls:"wide"},{n:2,hc:15000,pz:"Umroh untuk 2 Orang",cost:"Rp 5.000",img:"umroh",cls:"round"},{n:3,hc:10000,pz:"Emas 10 Gram",cost:"Rp 2.500",img:"emas",cls:"round"}];
+const DATA=[{"r":1,"n":"LENTERA DIGITAL NUSANTARA","p":"JATIM","t":10733,"hc":10681,"s":52,"x":0,"mm":[[0,0,0],[10681,52,0],[0,0,0]]},{"r":2,"n":"RAFA TEKNOLOGI SOLUSI","p":"JABODEBEK - BANTEN","t":6308,"hc":6303,"s":5,"x":0,"mm":[[48,5,0],[43,0,0],[6212,0,0]]},{"r":3,"n":"ARIOSY SADIA RESWARA","p":"JATENG","t":5658,"hc":5080,"s":531,"x":47,"mm":[[1332,525,47],[2253,6,0],[1495,0,0]]},{"r":4,"n":"DUTA ANUGRAH DAMAI SEJAHTERA","p":"JATIM","t":5223,"hc":4700,"s":507,"x":16,"mm":[[1404,507,16],[1928,0,0],[1368,0,0]]},{"r":5,"n":"JARING SOLUSI PERSADA","p":"JATENG","t":3612,"hc":3037,"s":575,"x":0,"mm":[[3037,575,0],[0,0,0],[0,0,0]]},{"r":6,"n":"DAPOER POESAT NOESANTARA GROUP","p":"JABODEBEK - BANTEN","t":3128,"hc":2895,"s":227,"x":6,"mm":[[1198,188,6],[1142,39,0],[555,0,0]]},{"r":7,"n":"CITRA META DATA","p":"JABODEBEK - BANTEN","t":3786,"hc":2730,"s":1056,"x":0,"mm":[[2730,1056,0],[0,0,0],[0,0,0]]},{"r":8,"n":"BERATHI","p":"JABODEBEK - BANTEN","t":2540,"hc":2418,"s":120,"x":2,"mm":[[615,113,2],[1071,7,0],[732,0,0]]},{"r":9,"n":"TOWER BERSAMA GROUP","p":"JABAR","t":2553,"hc":2368,"s":174,"x":11,"mm":[[1038,171,11],[934,3,0],[396,0,0]]},{"r":10,"n":"KHATULISTIWA JARINGAN NUSATECH","p":"JATIM","t":2570,"hc":2234,"s":324,"x":12,"mm":[[838,308,12],[885,16,0],[511,0,0]]},{"r":11,"n":"PANGKALAN LINTAS DATA PALINDO","p":"JABAR","t":3584,"hc":2061,"s":1523,"x":0,"mm":[[2060,1523,0],[1,0,0],[0,0,0]]},{"r":12,"n":"BURAQ TELEKOMUNIKASI INDONESIA","p":"OTHER","t":2228,"hc":2002,"s":226,"x":0,"mm":[[0,0,0],[0,0,0],[2002,226,0]]},{"r":13,"n":"DESNARUM JAYA AKASHA","p":"JATENG","t":2000,"hc":1957,"s":41,"x":2,"mm":[[590,41,2],[867,0,0],[500,0,0]]},{"r":14,"n":"SALWA CITRA MANDIRI","p":"JATIM","t":1531,"hc":1502,"s":29,"x":0,"mm":[[566,29,0],[642,0,0],[294,0,0]]},{"r":15,"n":"METRO DUTA SELARAS","p":"JABODEBEK - BANTEN","t":1516,"hc":1468,"s":48,"x":0,"mm":[[225,28,0],[746,20,0],[497,0,0]]},{"r":16,"n":"FANIZ AMANAT BERSAMA","p":"JABODEBEK - BANTEN","t":1430,"hc":1350,"s":54,"x":26,"mm":[[572,54,26],[488,0,0],[290,0,0]]},{"r":17,"n":"PERSONEL ALIH DAYA","p":"JATENG","t":1422,"hc":1336,"s":76,"x":10,"mm":[[442,76,10],[515,0,0],[379,0,0]]},{"r":18,"n":"LINGKUP TOTAL TECHNOLOGY","p":"JATIM","t":1601,"hc":1262,"s":338,"x":1,"mm":[[405,338,1],[604,0,0],[253,0,0]]},{"r":19,"n":"KASIH RAJAWALI SEJAHTERA","p":"JABAR","t":1280,"hc":1209,"s":71,"x":0,"mm":[[276,68,0],[445,3,0],[488,0,0]]},{"r":20,"n":"FIBER DATA NUSANTARA","p":"JABODEBEK - BANTEN","t":1296,"hc":1114,"s":181,"x":1,"mm":[[427,102,1],[442,76,0],[245,3,0]]},{"r":21,"n":"JARINGAN INTERNET BANTEN\t","p":"JABAR","t":2581,"hc":1099,"s":1482,"x":0,"mm":[[1099,1482,0],[0,0,0],[0,0,0]]},{"r":22,"n":"KRESA UTAMA MANDIRI","p":"JABODEBEK - BANTEN","t":1057,"hc":1049,"s":8,"x":0,"mm":[[88,8,0],[455,0,0],[506,0,0]]},{"r":23,"n":"NURIZ BERKAH ABADI","p":"JABODEBEK - BANTEN","t":894,"hc":856,"s":34,"x":4,"mm":[[409,32,4],[288,2,0],[159,0,0]]},{"r":24,"n":"IDKO ECO JAYA ENERGI","p":"JATENG","t":868,"hc":845,"s":23,"x":0,"mm":[[335,23,0],[361,0,0],[149,0,0]]},{"r":25,"n":"CHARA ABADI SEJAHTERA","p":"JABAR","t":858,"hc":833,"s":25,"x":0,"mm":[[311,25,0],[313,0,0],[209,0,0]]},{"r":26,"n":"PHATRIA INTI PERSADA","p":"JABAR","t":779,"hc":773,"s":6,"x":0,"mm":[[19,6,0],[15,0,0],[739,0,0]]},{"r":27,"n":"SOLUSI SINERGI BORNEO","p":"OTHER","t":696,"hc":678,"s":18,"x":0,"mm":[[185,18,0],[321,0,0],[172,0,0]]},{"r":28,"n":"ASSET RECOVERY INDONESIA","p":"JABODEBEK - BANTEN","t":688,"hc":668,"s":18,"x":2,"mm":[[198,18,2],[329,0,0],[141,0,0]]},{"r":29,"n":"PASS INTERNET INDONESIA","p":"JATENG","t":685,"hc":646,"s":39,"x":0,"mm":[[210,35,0],[246,4,0],[190,0,0]]},{"r":30,"n":"ERAJAYA MAKMUR PERKASA","p":"JATIM","t":704,"hc":612,"s":91,"x":1,"mm":[[243,91,1],[268,0,0],[101,0,0]]},{"r":31,"n":"PUTRA MALIK SEJAHTERA","p":"JATENG","t":613,"hc":602,"s":10,"x":1,"mm":[[211,10,1],[287,0,0],[104,0,0]]},{"r":32,"n":"PUTRA LEBAK BANTEN","p":"JABODEBEK - BANTEN","t":626,"hc":590,"s":36,"x":0,"mm":[[258,36,0],[188,0,0],[144,0,0]]},{"r":33,"n":"MIGE TAMA SINERGI","p":"JATENG","t":634,"hc":576,"s":42,"x":16,"mm":[[219,34,16],[232,8,0],[125,0,0]]},{"r":34,"n":"JAMBON ELEKTRIK UTAMA","p":"JATENG","t":585,"hc":552,"s":26,"x":7,"mm":[[223,25,7],[190,1,0],[139,0,0]]},{"r":35,"n":"JAYAHANA MUNAURA MEKANIKA SELARAS","p":"JABAR","t":585,"hc":529,"s":51,"x":5,"mm":[[248,47,5],[156,4,0],[125,0,0]]},{"r":36,"n":"CLOVER TECH DIGITAL","p":"JABAR","t":556,"hc":521,"s":27,"x":8,"mm":[[288,27,8],[168,0,0],[65,0,0]]},{"r":37,"n":"BERKAH SERIKAT MANDIRI","p":"JATENG","t":552,"hc":485,"s":67,"x":0,"mm":[[129,60,0],[134,7,0],[222,0,0]]},{"r":38,"n":"FAJAR MITRA KRIDA ABADI","p":"JATENG","t":491,"hc":473,"s":18,"x":0,"mm":[[269,18,0],[95,0,0],[109,0,0]]},{"r":39,"n":"SENJU METADATA INDONESIA","p":"JABAR","t":547,"hc":470,"s":77,"x":0,"mm":[[0,0,0],[470,77,0],[0,0,0]]},{"r":40,"n":"CAHAYA DUA PUTRA","p":"JABAR","t":481,"hc":468,"s":13,"x":0,"mm":[[111,12,0],[229,1,0],[128,0,0]]},{"r":41,"n":"JARINGAN CYBER EVO","p":"JABODEBEK - BANTEN","t":463,"hc":463,"s":0,"x":0,"mm":[[0,0,0],[0,0,0],[463,0,0]]},{"r":42,"n":"BERKAT BERSAMA TEKNIK","p":"JATIM","t":472,"hc":461,"s":11,"x":0,"mm":[[186,11,0],[140,0,0],[135,0,0]]},{"r":43,"n":"SRINARENDRA SEJAHTERA ABADI","p":"JATENG","t":462,"hc":447,"s":15,"x":0,"mm":[[239,15,0],[126,0,0],[82,0,0]]},{"r":44,"n":"PUTRA TELEKOMUNIKASI INDONESIA","p":"JATENG","t":432,"hc":423,"s":9,"x":0,"mm":[[271,7,0],[93,2,0],[59,0,0]]},{"r":45,"n":"BLUE CONNECT INDONESIA","p":"JABAR","t":463,"hc":412,"s":49,"x":2,"mm":[[175,42,2],[156,7,0],[81,0,0]]},{"r":46,"n":"AZZAHRA RAJAWALI MAKMUR","p":"JATENG","t":437,"hc":400,"s":37,"x":0,"mm":[[180,33,0],[102,4,0],[118,0,0]]},{"r":47,"n":"MITRA WANWAN DIKDIK","p":"JABAR","t":408,"hc":400,"s":8,"x":0,"mm":[[93,8,0],[182,0,0],[125,0,0]]},{"r":48,"n":"KEDIREN NET MEDIA BLORA","p":"JATENG","t":412,"hc":397,"s":15,"x":0,"mm":[[148,15,0],[162,0,0],[87,0,0]]},{"r":49,"n":"PANDU SATRIA WICAKSANA","p":"JATIM","t":414,"hc":396,"s":18,"x":0,"mm":[[137,18,0],[112,0,0],[147,0,0]]},{"r":50,"n":"RIA KUSUMAH BERSAMA","p":"JABODEBEK - BANTEN","t":393,"hc":392,"s":1,"x":0,"mm":[[39,1,0],[244,0,0],[109,0,0]]},{"r":51,"n":"GOLDEN NETWORK NUSANTARA","p":"JATENG","t":410,"hc":386,"s":24,"x":0,"mm":[[206,24,0],[126,0,0],[54,0,0]]},{"r":52,"n":"TRIJAYA MAJU TOTALINDO","p":"JABAR","t":396,"hc":379,"s":17,"x":0,"mm":[[153,15,0],[147,2,0],[79,0,0]]},{"r":53,"n":"TRIZA PRATAMA","p":"JABAR","t":413,"hc":373,"s":39,"x":1,"mm":[[107,39,1],[148,0,0],[118,0,0]]},{"r":54,"n":"NABAWI NETWORK INDONESIA","p":"JABODEBEK - BANTEN","t":373,"hc":352,"s":17,"x":4,"mm":[[150,16,4],[165,1,0],[37,0,0]]},{"r":55,"n":"NUSA BAKTI KOMUNIKA","p":"JABAR","t":377,"hc":348,"s":24,"x":5,"mm":[[157,24,5],[126,0,0],[65,0,0]]},{"r":56,"n":"MAWAH MITRA MANDIRI","p":"JATIM","t":349,"hc":342,"s":6,"x":1,"mm":[[94,6,1],[128,0,0],[120,0,0]]},{"r":57,"n":"DELAPAN UNSUR INTI TAMA","p":"JABODEBEK - BANTEN","t":320,"hc":308,"s":10,"x":2,"mm":[[129,9,2],[146,1,0],[33,0,0]]},{"r":58,"n":"RAHAYU KARYA MESARI","p":"JABAR","t":375,"hc":296,"s":79,"x":0,"mm":[[173,79,0],[86,0,0],[37,0,0]]},{"r":59,"n":"VANTARA KARYA JAYA","p":"JABODEBEK - BANTEN","t":341,"hc":291,"s":49,"x":1,"mm":[[110,38,1],[106,11,0],[75,0,0]]},{"r":60,"n":"SAMUDERA EMAS NUSANTARA","p":"JATENG","t":261,"hc":258,"s":3,"x":0,"mm":[[123,3,0],[92,0,0],[43,0,0]]},{"r":61,"n":"GERBANG NUSANTARA SAKTI","p":"JATIM","t":242,"hc":236,"s":6,"x":0,"mm":[[31,6,0],[137,0,0],[68,0,0]]},{"r":62,"n":"BERKAH INTER GENERATION","p":"JATENG","t":230,"hc":226,"s":4,"x":0,"mm":[[41,4,0],[118,0,0],[67,0,0]]},{"r":63,"n":"VINMORZA JAYA NUSANTARA","p":"JABODEBEK - BANTEN","t":232,"hc":223,"s":9,"x":0,"mm":[[81,9,0],[67,0,0],[75,0,0]]},{"r":64,"n":"CIPTA OPTIMAL SOLUSI","p":"JABAR","t":235,"hc":212,"s":23,"x":0,"mm":[[40,23,0],[85,0,0],[87,0,0]]},{"r":65,"n":"PRIMA AKSES SOLUSI GLOBAL","p":"JATENG","t":201,"hc":201,"s":0,"x":0,"mm":[[42,0,0],[60,0,0],[99,0,0]]},{"r":66,"n":"MATERIAL SUPPLY INDONESIA","p":"JATENG","t":197,"hc":187,"s":10,"x":0,"mm":[[85,9,0],[73,1,0],[29,0,0]]},{"r":67,"n":"MITRA METASTRUKTUR GLOBAL","p":"JABODEBEK - BANTEN","t":203,"hc":186,"s":17,"x":0,"mm":[[90,17,0],[67,0,0],[29,0,0]]},{"r":68,"n":"KHARISMA ELSYADAI SUKSES ABADI","p":"JATIM","t":260,"hc":185,"s":75,"x":0,"mm":[[106,75,0],[51,0,0],[28,0,0]]},{"r":69,"n":"DARIA PRATAMA MANDIRI","p":"JATIM","t":184,"hc":180,"s":4,"x":0,"mm":[[102,4,0],[46,0,0],[32,0,0]]},{"r":70,"n":"ADHI BIMA PARAMITHA","p":"JATIM","t":177,"hc":172,"s":5,"x":0,"mm":[[69,5,0],[64,0,0],[39,0,0]]},{"r":71,"n":"TELEMEDIA NETWORK CAKRAWALA","p":"JABODEBEK - BANTEN","t":171,"hc":171,"s":0,"x":0,"mm":[[36,0,0],[91,0,0],[44,0,0]]},{"r":72,"n":"LINGKAR KABEL TELEKOMUNIKASI","p":"JATENG","t":175,"hc":169,"s":6,"x":0,"mm":[[64,6,0],[70,0,0],[35,0,0]]},{"r":73,"n":"SEMERU AGUNG MANDIRI","p":"JATIM","t":180,"hc":164,"s":16,"x":0,"mm":[[74,16,0],[58,0,0],[32,0,0]]},{"r":74,"n":"DECON SUKSES INDONESIA","p":"JABODEBEK - BANTEN","t":162,"hc":162,"s":0,"x":0,"mm":[[38,0,0],[88,0,0],[36,0,0]]},{"r":75,"n":"HANDAYANI FIBER MEDIA","p":"JABAR","t":167,"hc":160,"s":7,"x":0,"mm":[[54,7,0],[57,0,0],[49,0,0]]},{"r":76,"n":"RIZKY DIGITAL SOLUSINDO","p":"JABODEBEK - BANTEN","t":160,"hc":155,"s":5,"x":0,"mm":[[36,4,0],[72,1,0],[47,0,0]]},{"r":77,"n":"KREASI INOVASI ONLINE SEJAHTERA NETWORK","p":"JATENG","t":182,"hc":149,"s":26,"x":7,"mm":[[91,23,7],[39,3,0],[19,0,0]]},{"r":78,"n":"SARANA MANDIRI USAHA UNGGUL","p":"JABODEBEK - BANTEN","t":156,"hc":145,"s":11,"x":0,"mm":[[58,11,0],[57,0,0],[30,0,0]]},{"r":79,"n":"LIM CIPTA UTAMA","p":"JABAR","t":151,"hc":139,"s":12,"x":0,"mm":[[65,12,0],[57,0,0],[17,0,0]]},{"r":80,"n":"TIGA NOVA SENTOSA","p":"JABAR","t":139,"hc":138,"s":1,"x":0,"mm":[[62,1,0],[55,0,0],[21,0,0]]},{"r":81,"n":"RAJASTAR MEDIA NUSANTARA","p":"JABAR","t":148,"hc":137,"s":11,"x":0,"mm":[[44,11,0],[51,0,0],[42,0,0]]},{"r":82,"n":"WIJAYA PRIMA TELEINDO","p":"JATENG","t":134,"hc":134,"s":0,"x":0,"mm":[[12,0,0],[50,0,0],[72,0,0]]},{"r":83,"n":"RIZQI KARYA BERSAMA","p":"JATENG","t":155,"hc":131,"s":24,"x":0,"mm":[[66,24,0],[44,0,0],[21,0,0]]},{"r":84,"n":"BINA UPAYA SEMESTA","p":"JABODEBEK - BANTEN","t":129,"hc":129,"s":0,"x":0,"mm":[[0,0,0],[14,0,0],[115,0,0]]},{"r":85,"n":"DUKODU DIGITAL SOLUTION","p":"JABAR","t":149,"hc":129,"s":20,"x":0,"mm":[[47,20,0],[59,0,0],[23,0,0]]},{"r":86,"n":"CYBER NETWORK SOLUSINDO","p":"JABAR","t":133,"hc":123,"s":10,"x":0,"mm":[[62,10,0],[56,0,0],[5,0,0]]},{"r":87,"n":"DATANET SOLUSI MAKMUR BERKAH","p":"JABAR","t":117,"hc":117,"s":0,"x":0,"mm":[[0,0,0],[32,0,0],[85,0,0]]},{"r":88,"n":"ALIGATOR FIBER OPTIC","p":"JABODEBEK - BANTEN","t":117,"hc":111,"s":6,"x":0,"mm":[[59,6,0],[36,0,0],[16,0,0]]},{"r":89,"n":"SAPUTRA GLOBAL NUSANTARA","p":"JABODEBEK - BANTEN","t":163,"hc":110,"s":53,"x":0,"mm":[[56,50,0],[31,3,0],[23,0,0]]},{"r":90,"n":"MEGA NETWORKING ABADI","p":"JATIM","t":114,"hc":107,"s":7,"x":0,"mm":[[80,7,0],[22,0,0],[5,0,0]]},{"r":91,"n":"CITRA DAYA MAXIMA","p":"JABODEBEK - BANTEN","t":122,"hc":106,"s":16,"x":0,"mm":[[19,8,0],[81,8,0],[6,0,0]]},{"r":92,"n":"ANDOR GLOBAL PERKASA","p":"JABAR","t":116,"hc":102,"s":14,"x":0,"mm":[[36,14,0],[24,0,0],[42,0,0]]},{"r":93,"n":"PULINTA KARYA UTAMA","p":"JATIM","t":108,"hc":102,"s":6,"x":0,"mm":[[76,6,0],[26,0,0],[0,0,0]]},{"r":94,"n":"ULTRA MANDIRI TEKNOLOGI","p":"JABAR","t":98,"hc":96,"s":2,"x":0,"mm":[[33,2,0],[44,0,0],[19,0,0]]},{"r":95,"n":"OLEAN PERMATA TELEMATIKA","p":"JATIM","t":99,"hc":95,"s":4,"x":0,"mm":[[30,3,0],[50,1,0],[15,0,0]]},{"r":96,"n":"STEP POINT INDONESIA","p":"JATIM","t":104,"hc":93,"s":11,"x":0,"mm":[[16,6,0],[63,5,0],[14,0,0]]},{"r":97,"n":"PUTRA PERSADA TAMA","p":"JATENG","t":87,"hc":83,"s":4,"x":0,"mm":[[25,4,0],[36,0,0],[22,0,0]]},{"r":98,"n":"STAR HOME INDONESIA","p":"JABAR","t":85,"hc":83,"s":2,"x":0,"mm":[[30,2,0],[33,0,0],[20,0,0]]},{"r":99,"n":"RADHIKA JAYA PRATAMA","p":"JABAR","t":87,"hc":80,"s":7,"x":0,"mm":[[24,7,0],[38,0,0],[18,0,0]]},{"r":100,"n":"LENTERA ABADI SOLUSINET","p":"JABAR","t":82,"hc":79,"s":3,"x":0,"mm":[[15,3,0],[40,0,0],[24,0,0]]},{"r":101,"n":"DIGITAL ANDALAN SOLUSI","p":"JABODEBEK - BANTEN","t":80,"hc":78,"s":2,"x":0,"mm":[[31,2,0],[26,0,0],[21,0,0]]},{"r":102,"n":"J & JC CONSULTING","p":"JABAR","t":81,"hc":75,"s":6,"x":0,"mm":[[27,4,0],[14,2,0],[34,0,0]]},{"r":103,"n":"POWER TELCO INDUSTRI","p":"JABODEBEK - BANTEN","t":73,"hc":70,"s":3,"x":0,"mm":[[39,3,0],[26,0,0],[5,0,0]]},{"r":104,"n":"NETIN DATA PRATAMA","p":"JABODEBEK - BANTEN","t":79,"hc":68,"s":11,"x":0,"mm":[[43,10,0],[15,1,0],[10,0,0]]},{"r":105,"n":"ARJI TECH INDONESIA","p":"JABODEBEK - BANTEN","t":67,"hc":65,"s":2,"x":0,"mm":[[31,2,0],[21,0,0],[13,0,0]]},{"r":106,"n":"CAHAYA TEKNO UNIVERSA","p":"JABAR","t":66,"hc":65,"s":1,"x":0,"mm":[[29,1,0],[16,0,0],[20,0,0]]},{"r":107,"n":"NUGROHO INFRASTRUKTUR TECHNOLOGY","p":"JABAR","t":65,"hc":61,"s":4,"x":0,"mm":[[30,3,0],[21,1,0],[10,0,0]]},{"r":108,"n":"ALLNET DIGITAL INDONESIA","p":"JABODEBEK - BANTEN","t":64,"hc":57,"s":7,"x":0,"mm":[[44,7,0],[7,0,0],[6,0,0]]},{"r":109,"n":"DATAKOM STRATA TIGA","p":"JABAR","t":57,"hc":55,"s":2,"x":0,"mm":[[15,2,0],[23,0,0],[17,0,0]]},{"r":110,"n":"WIDIA KARYA ERA MANDIRI UTAMA","p":"JABODEBEK - BANTEN","t":52,"hc":52,"s":0,"x":0,"mm":[[20,0,0],[22,0,0],[10,0,0]]},{"r":111,"n":"ANUGERAH SELARAS INDONESIA","p":"JATENG","t":52,"hc":51,"s":1,"x":0,"mm":[[20,1,0],[20,0,0],[11,0,0]]},{"r":112,"n":"BINA TARUNA MANDIRI","p":"JABODEBEK - BANTEN","t":51,"hc":51,"s":0,"x":0,"mm":[[22,0,0],[12,0,0],[17,0,0]]},{"r":113,"n":"TUJUH SINAR ABADI","p":"JATENG","t":51,"hc":49,"s":2,"x":0,"mm":[[40,2,0],[6,0,0],[3,0,0]]},{"r":114,"n":"JASIKOM INDONESIA","p":"JABAR","t":51,"hc":48,"s":3,"x":0,"mm":[[10,3,0],[16,0,0],[22,0,0]]},{"r":115,"n":"RENALDI","p":"JATENG","t":49,"hc":48,"s":1,"x":0,"mm":[[17,1,0],[12,0,0],[19,0,0]]},{"r":116,"n":"JALATIKA AGUNG PERKASA","p":"JABAR","t":47,"hc":46,"s":1,"x":0,"mm":[[25,1,0],[14,0,0],[7,0,0]]},{"r":117,"n":"SATYA JALA MANDIRI","p":"JATIM","t":51,"hc":46,"s":5,"x":0,"mm":[[7,5,0],[29,0,0],[10,0,0]]},{"r":118,"n":"SIMBIKA TEKNOLOGI SOLUSI","p":"JATIM","t":42,"hc":41,"s":1,"x":0,"mm":[[18,1,0],[15,0,0],[8,0,0]]},{"r":119,"n":"QUEENSHA MIKAILA RAHAYU","p":"JABAR","t":42,"hc":40,"s":2,"x":0,"mm":[[17,2,0],[16,0,0],[7,0,0]]},{"r":120,"n":"TRANS ARTHA TEKNOLOGI NUSANTARA","p":"JATENG","t":42,"hc":40,"s":2,"x":0,"mm":[[25,2,0],[11,0,0],[4,0,0]]},{"r":121,"n":"NEIMA NETWORKS ACCESS","p":"JABODEBEK - BANTEN","t":35,"hc":34,"s":1,"x":0,"mm":[[9,1,0],[10,0,0],[15,0,0]]},{"r":122,"n":"TECH","p":"JATENG","t":34,"hc":34,"s":0,"x":0,"mm":[[0,0,0],[20,0,0],[14,0,0]]},{"r":123,"n":"GARUDA MITRA SOLUSI","p":"JATIM","t":29,"hc":28,"s":1,"x":0,"mm":[[14,1,0],[10,0,0],[4,0,0]]},{"r":124,"n":"JEJARING SOLUSI NUSANTARA","p":"JABODEBEK - BANTEN","t":32,"hc":28,"s":4,"x":0,"mm":[[16,3,0],[6,1,0],[6,0,0]]},{"r":125,"n":"DUA PUTRA AKAS SEJAHTERA","p":"JATIM","t":34,"hc":27,"s":7,"x":0,"mm":[[14,7,0],[5,0,0],[8,0,0]]},{"r":126,"n":"TUMINO","p":"JABAR","t":28,"hc":26,"s":2,"x":0,"mm":[[11,2,0],[10,0,0],[5,0,0]]},{"r":127,"n":"DAYA KARYA MANDIRI","p":"JATIM","t":30,"hc":24,"s":6,"x":0,"mm":[[14,6,0],[6,0,0],[4,0,0]]},{"r":128,"n":"TRI AKSES NUSANTARA","p":"JATENG","t":22,"hc":21,"s":1,"x":0,"mm":[[9,1,0],[10,0,0],[2,0,0]]},{"r":129,"n":"PILAR GAPURA NUSA","p":"JATENG","t":21,"hc":20,"s":1,"x":0,"mm":[[4,1,0],[9,0,0],[7,0,0]]},{"r":130,"n":"CIPTA AKSES INDOTAMA","p":"JATIM","t":19,"hc":19,"s":0,"x":0,"mm":[[7,0,0],[4,0,0],[8,0,0]]},{"r":131,"n":"METRO AKSES PRATAMA","p":"JATENG","t":20,"hc":19,"s":1,"x":0,"mm":[[10,1,0],[7,0,0],[2,0,0]]},{"r":132,"n":"AKSES ARTHA MEDIA","p":"JATENG","t":16,"hc":16,"s":0,"x":0,"mm":[[10,0,0],[3,0,0],[3,0,0]]},{"r":133,"n":"QUEEN TECH GLOBAL","p":"JABAR","t":15,"hc":15,"s":0,"x":0,"mm":[[6,0,0],[9,0,0],[0,0,0]]},{"r":134,"n":"SKYNET LINTAS NUSANTARA","p":"JATIM","t":14,"hc":14,"s":0,"x":0,"mm":[[0,0,0],[12,0,0],[2,0,0]]},{"r":135,"n":"ZONA OPTIC NUSANTARA","p":"JABODEBEK - BANTEN","t":14,"hc":14,"s":0,"x":0,"mm":[[4,0,0],[5,0,0],[5,0,0]]},{"r":136,"n":"ANUGRAH SUKSES ABADI COMMUNICATION","p":"JATIM","t":13,"hc":13,"s":0,"x":0,"mm":[[2,0,0],[6,0,0],[5,0,0]]},{"r":137,"n":"MITRA JAVA TECHNOLOGY","p":"JATIM","t":13,"hc":13,"s":0,"x":0,"mm":[[5,0,0],[6,0,0],[2,0,0]]},{"r":138,"n":"TANGGUH KAPITAL INFRASARANA","p":"JATENG","t":13,"hc":13,"s":0,"x":0,"mm":[[4,0,0],[7,0,0],[2,0,0]]},{"r":139,"n":"SINAR MODERN","p":"JATIM","t":12,"hc":12,"s":0,"x":0,"mm":[[3,0,0],[2,0,0],[7,0,0]]},{"r":140,"n":"OPMC INDONESIA","p":"JATIM","t":11,"hc":11,"s":0,"x":0,"mm":[[6,0,0],[5,0,0],[0,0,0]]},{"r":141,"n":"TERUS RAIH PRESTASI","p":"JABODEBEK - BANTEN","t":12,"hc":11,"s":1,"x":0,"mm":[[8,1,0],[2,0,0],[1,0,0]]},{"r":142,"n":"KOPERASI PEGAWAI TELKOM MALANG KOPEGTEL","p":"JATIM","t":9,"hc":9,"s":0,"x":0,"mm":[[6,0,0],[0,0,0],[3,0,0]]},{"r":143,"n":"SYAMINDO TEKNIK MANDIRI","p":"JABAR","t":12,"hc":9,"s":3,"x":0,"mm":[[3,3,0],[3,0,0],[3,0,0]]},{"r":144,"n":"KAWAN INFORMATIKA TEKNOLOGI ABADI","p":"JATENG","t":8,"hc":8,"s":0,"x":0,"mm":[[5,0,0],[3,0,0],[0,0,0]]},{"r":145,"n":"MEGA ARTHA CARAKA","p":"JABODEBEK - BANTEN","t":8,"hc":8,"s":0,"x":0,"mm":[[6,0,0],[2,0,0],[0,0,0]]},{"r":146,"n":"BERKAH TEKNIK MITRA ABADI","p":"JATENG","t":7,"hc":7,"s":0,"x":0,"mm":[[0,0,0],[4,0,0],[3,0,0]]},{"r":147,"n":"NIXBIAN SOLUSI","p":"JABAR","t":7,"hc":6,"s":1,"x":0,"mm":[[1,1,0],[3,0,0],[2,0,0]]},{"r":148,"n":"BIMASAKTI SELULAR INDONESIA","p":"JABODEBEK - BANTEN","t":8,"hc":5,"s":3,"x":0,"mm":[[4,2,0],[1,1,0],[0,0,0]]},{"r":149,"n":"ASIANET","p":"JABODEBEK - BANTEN","t":4,"hc":4,"s":0,"x":0,"mm":[[1,0,0],[1,0,0],[2,0,0]]},{"r":150,"n":"KONNEK JAYA BERSAMA","p":"JABAR","t":6,"hc":4,"s":2,"x":0,"mm":[[2,2,0],[2,0,0],[0,0,0]]},{"r":151,"n":"FREDY NUGROHO","p":"JABODEBEK - BANTEN","t":3,"hc":3,"s":0,"x":0,"mm":[[0,0,0],[1,0,0],[2,0,0]]},{"r":152,"n":"TULUNGAGUNG NET","p":"JATIM","t":3,"hc":3,"s":0,"x":0,"mm":[[0,0,0],[1,0,0],[2,0,0]]},{"r":153,"n":"HAYOOKERJA ABHINAYA INDONESIA","p":"JATIM","t":4,"hc":2,"s":2,"x":0,"mm":[[2,2,0],[0,0,0],[0,0,0]]},{"r":154,"n":"TELKOM AKSES","p":"JABODEBEK - BANTEN","t":2,"hc":2,"s":0,"x":0,"mm":[[2,0,0],[0,0,0],[0,0,0]]},{"r":155,"n":"ANUGRAH BORNEO NUSANTARA","p":"JATENG","t":1,"hc":1,"s":0,"x":0,"mm":[[0,0,0],[1,0,0],[0,0,0]]},{"r":156,"n":"CAKRAWALA SOLUSI NUSANTARA","p":"JATENG","t":1,"hc":1,"s":0,"x":0,"mm":[[1,0,0],[0,0,0],[0,0,0]]},{"r":157,"n":"KOMANDO SEMUT MERAH","p":"JATIM","t":1111,"hc":0,"s":1111,"x":0,"mm":[[0,0,0],[0,1111,0],[0,0,0]]},{"r":158,"n":"RNJ NETWORK JARINGAN","p":"JABODEBEK - BANTEN","t":170,"hc":0,"s":170,"x":0,"mm":[[0,170,0],[0,0,0],[0,0,0]]}];
+const TOT={"t":96564,"a":85853,"s":10510,"x":201},MITRA=158;
+const fmt=n=>n.toLocaleString('id-ID');
+const cap=s=>s.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
+const tag=p=>p>=40?['LEGEND','t-legend']:p>=20?['ELITE','t-elite']:p>=10?['PRO','t-pro']:['RISING','t-rising'];
+const hue=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))%360;return h};
+const ini=s=>s.replace(/[^A-Za-z ]/g,'').trim().split(/\s+/).slice(0,2).map(w=>w[0]).join('');
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const listEl=document.getElementById('list'),q=document.getElementById('q'),fp=document.getElementById('fp');
+[...new Set(DATA.map(d=>d.p))].sort().forEach(p=>fp.insertAdjacentHTML('beforeend','<option>'+esc(p)+'</option>'));
+function hlt(name,term){const n=cap(name);if(!term)return esc(n);const i=n.toLowerCase().indexOf(term);if(i<0)return esc(n);return esc(n.slice(0,i))+'<span class="hl">'+esc(n.slice(i,i+term.length))+'</span>'+esc(n.slice(i+term.length))}
+const TB=[{n:1,hc:20000,pz:'Mobil BYD M6 DM'},{n:2,hc:15000,pz:'Umroh untuk 2 Orang'},{n:3,hc:10000,pz:'Emas 10 Gram'}];
+function nextT(hc){const n=[...TB].reverse().find(t=>hc<t.hc);return n?{n:n.n,hc:n.hc,p:hc/n.hc*100,left:n.hc-hc}:null}
+function tbadge(hc){const t=TB.find(x=>hc>=x.hc);return t?'<span class="tb t'+t.n+'" title="Tier '+t.n+' tercapai: '+t.pz+'">★ TIER '+t.n+'</span>':''}
+function renderList(){
+ const term=q.value.trim().toLowerCase();document.getElementById('sbox').classList.toggle('has',!!q.value);
+ const rows=DATA.filter(d=>(!term||d.n.toLowerCase().includes(term))&&(!fp.value||d.p===fp.value));
+ document.getElementById('cnt').textContent='Menampilkan '+rows.length+' dari '+DATA.length+' Mitra';
+ if(!rows.length){listEl.innerHTML='<div class="empty"><b>Mitra tidak ditemukan</b>Coba kata kunci atau filter lain.</div>';return}
+ listEl.innerHTML=rows.map(d=>{const i=d.r-1,nt=nextT(d.hc),pct=nt?nt.p:100,h=hue(d.n);
+ return `<div class="row ${d.r<=3?'r'+d.r:''}" data-i="${i}" tabindex="0" role="button" title="Klik untuk lihat HC per bulan"><div class="rank ${d.r<=3?'badge':''}">${d.r}</div>
+ <div class="who"><div class="av" style="background:linear-gradient(135deg,hsl(${h} 70% 45%),hsl(${(h+60)%360} 70% 30%))">${ini(d.n)}</div>
+ <div class="nm"><div class="nl"><b title="${esc(cap(d.n))}">${hlt(d.n,term)}</b>${tbadge(d.hc)}</div><div class="meta"><span class="pv">${esc(d.p)}</span><div class="bar"><i style="width:${Math.min(pct,100)}%"></i></div><span class="pct" title="${nt?pct.toFixed(1)+'% menuju Tier '+nt.n+' (kurang '+fmt(nt.left)+' HC)':'Semua tier tercapai'}">${nt?pct.toFixed(0)+'% → Tier '+nt.n:'Semua tier ✓'}</span></div></div></div>
+ <div class="num tot">${fmt(d.t)}</div><div class="num act">${fmt(d.hc)}</div><div class="num sus">${fmt(d.s)}</div><div class="num dis">${fmt(d.x)}</div></div>`}).join('')}
+const dd=document.getElementById('dd');let ddi=-1,ddItems=[];
+function ddOpen(){const term=q.value.trim().toLowerCase();
+ ddItems=DATA.filter(d=>(!term||d.n.toLowerCase().includes(term))&&(!fp.value||d.p===fp.value));ddi=-1;
+ dd.innerHTML=ddItems.length?ddItems.map((d,k)=>'<div class="ddi" role="option" data-k="'+k+'"><span class="dr">#'+d.r+'</span><span class="dn">'+hlt(d.n,term)+'</span><span class="dh">'+fmt(d.hc)+' HC</span></div>').join(''):'<div class="dde">Mitra tidak ditemukan</div>';
+ dd.classList.add('open');dd.scrollTop=0}
+const ddClose=()=>{dd.classList.remove('open');ddi=-1};
+function ddPick(k){const d=ddItems[k];if(!d)return;q.value=cap(d.n);ddClose();renderList()}
+function ddMove(n){const els=dd.querySelectorAll('.ddi');if(!els.length)return;ddi=(ddi+n+els.length)%els.length;els.forEach((e,i)=>e.classList.toggle('on',i===ddi));els[ddi].scrollIntoView({block:'nearest'})}
+q.addEventListener('focus',ddOpen);
+q.addEventListener('input',()=>{renderList();ddOpen()});
+q.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();if(!dd.classList.contains('open'))ddOpen();ddMove(1)}else if(e.key==='ArrowUp'){e.preventDefault();ddMove(-1)}else if(e.key==='Enter'){if(ddi>=0){e.preventDefault();ddPick(ddi)}else ddClose()}else if(e.key==='Escape'){ddClose()}});
+dd.addEventListener('mousedown',e=>{e.preventDefault();const it=e.target.closest('.ddi');if(it)ddPick(+it.dataset.k)});
+q.addEventListener('blur',ddClose);
+fp.addEventListener('change',()=>{if(document.activeElement===q)ddOpen()});fp.addEventListener('change',renderList);;
+document.getElementById('sclr').onclick=()=>{q.value='';renderList();q.focus();ddOpen()};
+const colsEl=document.querySelector('.cols');
+function syncCols(){const sb=listEl.offsetWidth-listEl.clientWidth;colsEl.style.paddingRight=(10+6+sb)+'px'}
+const _rl=renderList;renderList=function(){_rl();syncCols()};
+if(window.ResizeObserver)new ResizeObserver(syncCols).observe(listEl);
+window.addEventListener('resize',syncCols);
+renderList();
+document.getElementById('tiers').innerHTML=TIERS.map(t=>{const top=DATA[0].hc,p=Math.min(top/t.hc*100,100),left=Math.max(t.hc-top,0);
+ return `<div class="card c${t.n}"><div class="pic ${t.cls}"><img src="img/${t.img}.png" alt="${t.pz}"></div><div class="info"><div class="toprow"><span class="lbl">TIER ${t.n}</span><span class="need">${left>0?'Kurang '+fmt(left)+' HC':'Tercapai'}</span></div><div class="hc">${fmt(t.hc)}<small>HC</small></div><div class="prize">${t.pz}</div><div class="cost">Cost per HC ${t.cost}</div><div class="prog"><div class="tr"><i style="width:${p}%"></i></div><span>Mitra terdepan: ${fmt(top)} / ${fmt(t.hc)} HC (${p.toFixed(0)}%)</span></div></div></div>`}).join('');
+document.getElementById('wn').textContent=cap(DATA[0].n);
+{const d0=DATA[0],ach=TB.find(t=>d0.hc>=t.hc),nt=nextT(d0.hc);
+ document.getElementById('ws').innerHTML=fmt(d0.hc)+' HC'+(ach?' · <b class="wa">★ Tier '+ach.n+' tercapai</b>':'')+'<br>'+(nt?nt.p.toFixed(1)+'% menuju <b class="wn">Tier '+nt.n+'</b> · kurang '+fmt(nt.left)+' HC':'Semua tier tercapai')}
+document.getElementById('tot').textContent=fmt(TOT.t);document.getElementById('act').textContent=fmt(TOT.a);
+document.getElementById('mit').textContent=MITRA;
+
+listEl.classList.add('enter');setTimeout(()=>listEl.classList.remove('enter'),1400);
+listEl.addEventListener('mousemove',e=>{const r=e.target.closest('.row');if(!r)return;const b=r.getBoundingClientRect();r.style.setProperty('--mx',(e.clientX-b.left)+'px');r.style.setProperty('--my',(e.clientY-b.top)+'px')});
+const tiersEl=document.getElementById('tiers');
+tiersEl.addEventListener('mousemove',e=>{const c=e.target.closest('.card');if(!c)return;const b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;c.style.setProperty('--ry',(x*7)+'deg');c.style.setProperty('--rx',(-y*7)+'deg')});
+tiersEl.addEventListener('mouseout',e=>{const c=e.target.closest('.card');if(c&&!c.contains(e.relatedTarget)){c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')}});
+const MON=['Oktober','November','Desember'];
+const modal=document.getElementById('modal'),mbody=document.getElementById('mbody');
+function openM(i){const d=DATA[i],h=hue(d.n),act=d.mm.map(x=>x[0]),mx=Math.max(...act,1),best=act.indexOf(Math.max(...act));
+ mbody.innerHTML=`<div class="mh"><div class="av" style="background:linear-gradient(135deg,hsl(${h} 70% 45%),hsl(${(h+60)%360} 70% 30%))">${ini(d.n)}</div><div><small>PERINGKAT #${d.r}</small><b id="mname">${cap(d.n)}</b><span>${d.p}</span></div></div>
+ <div class="m4"><div><span>TOTAL HC</span><b>${fmt(d.t)}</b></div><div class="ac"><span>ACTIVE</span><b>${fmt(d.hc)}</b></div><div class="su"><span>SUSPEND</span><b>${fmt(d.s)}</b></div><div class="di"><span>DISMANTLE</span><b>${fmt(d.x)}</b></div></div>
+ <div class="mt">HC ACTIVE PER BULAN</div>
+ ${d.mm.map((v,k)=>`<div class="mr ${k===best?'best':''}"><span>${MON[k]}</span><div class="tr"><i style="width:${v[0]/mx*100}%"></i></div><b>${fmt(v[0])}</b><div class="md">Total ${fmt(v[0]+v[1]+v[2])} · Suspend ${fmt(v[1])} · Dismantle ${fmt(v[2])}</div></div>`).join('')}
+ <div class="mtiers">${TIERS.slice().reverse().map(t=>`<div class="${d.hc>=t.hc?'ok':''}">TIER ${t.n}<b>${d.hc>=t.hc?'Tercapai':(d.hc/t.hc*100).toFixed(0)+'%'}</b>${fmt(t.hc)} HC</div>`).join('')}</div>
+ <div class="mn">HC = pelanggan dengan aktivasi di bulan tersebut, termasuk migrasi. Progres tier dihitung dari HC Active.</div>`;
+ modal.classList.add('open');document.getElementById('mx').focus()}
+const closeM=()=>modal.classList.remove('open');
+document.getElementById('list').addEventListener('click',e=>{const r=e.target.closest('.row');if(r)openM(+r.dataset.i)});
+document.getElementById('list').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){const r=e.target.closest('.row');if(r){e.preventDefault();openM(+r.dataset.i)}}});
+document.getElementById('mx').onclick=closeM;
+modal.addEventListener('click',e=>{if(e.target===modal)closeM()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM()});
+</script>
+</body>
+</html>
